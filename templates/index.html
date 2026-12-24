@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vayuputra Drone Monitoring System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>VAYUPUTRA</h1>
+    <p>DRONE MONITORING SYSTEM</p>
+    <div id="clock">00:00:00</div>
+</header>
+
+<main>
+
+    <section class="status-section">
+        <h2>System Status</h2>
+
+        <div class="status-grid">
+            <div class="status-card">
+                <h3>Backend</h3>
+                <p id="serverStatus">Checking...</p>
+            </div>
+
+            <div class="status-card">
+                <h3>Camera</h3>
+                <p>Not Connected</p>
+            </div>
+
+            <div class="status-card">
+                <h3>Telemetry</h3>
+                <p>Not Connected</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="camera-section">
+        <h2>Live Camera Feed</h2>
+
+        <div class="camera-box">
+            <p>NO CAMERA SIGNAL</p>
+            <span>Camera feed will appear here after integration.</span>
+        </div>
+    </section>
+
+    <section class="telemetry-section">
+        <h2>Drone Telemetry</h2>
+
+        <div class="telemetry-grid">
+
+            <div class="data-card">
+                <h3>Altitude</h3>
+                <p>-- m</p>
+            </div>
+
+            <div class="data-card">
+                <h3>Speed</h3>
+                <p>-- m/s</p>
+            </div>
+
+            <div class="data-card">
+                <h3>Battery</h3>
+                <p>-- %</p>
+            </div>
+
+            <div class="data-card">
+                <h3>Heading</h3>
+                <p>-- °</p>
+            </div>
+
+            <div class="data-card">
+                <h3>Latitude</h3>
+                <p>--</p>
+            </div>
+
+            <div class="data-card">
+                <h3>Longitude</h3>
+                <p>--</p>
+            </div>
+
+            <div class="data-card">
+                <h3>GPS Satellites</h3>
+                <p>--</p>
+            </div>
+
+            <div class="data-card">
+                <h3>Flight Mode</h3>
+                <p>--</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="detection-section">
+        <h2>Object Detection</h2>
+
+        <div class="detection-grid">
+            <div class="detection-card">Tripod</div>
+            <div class="detection-card">Hammer</div>
+            <div class="detection-card">Marker Flag</div>
+            <div class="detection-card">Instrument Box</div>
+            <div class="detection-card">Sensor Module</div>
+            <div class="detection-card">Solar Panel</div>
+        </div>
+    </section>
+
+    <section class="gps-section">
+        <h2>GPS Location</h2>
+
+        <div class="gps-box">
+            <p>GPS MAP PLACEHOLDER</p>
+            <span>Drone location will be displayed here after telemetry integration.</span>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    VAYUPUTRA | Drone Monitoring System
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
